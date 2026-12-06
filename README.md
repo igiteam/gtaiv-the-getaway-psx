@@ -52,6 +52,11 @@ A total conversion project that rebuilds the London crime story and cinematic dr
 >
 > Go star the original projects and support them.
 
+
+[![gtaiv-decomp.png](https://raw.githubusercontent.com/igiteam/gtaiv-the-getaway-psx/refs/heads/main/gtaiv-decomp.png)](https://raw.githubusercontent.com/igiteam/gtaiv-the-getaway-psx/refs/heads/main/gtaiv-decomp.png)
+[![gtaiv-decomp-function-map.png](https://raw.githubusercontent.com/igiteam/gtaiv-the-getaway-psx/refs/heads/main/gtaiv-decomp-function-map.png)](https://raw.githubusercontent.com/igiteam/gtaiv-the-getaway-psx/refs/heads/main/gtaiv-decomp-function-map.png)
+
+
 ## Play it
 You need your **own** GTA IV for the **USA Xbox 360**. No game files come with this.
 
