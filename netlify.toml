@@ -1,0 +1,14 @@
+[build]
+  # Update `publish` if your compiled web files live in a subfolder (e.g., "web/build" or "dist")
+  publish = "."
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Cross-Origin-Opener-Policy = "same-origin"
+    Cross-Origin-Embedder-Policy = "require-corp"
+
+[[headers]]
+  for = "/*.wasm"
+  [headers.values]
+    Content-Type = "application/wasm"
