@@ -9,7 +9,7 @@ A total conversion project that rebuilds the London crime story and cinematic dr
 [https://api.github.com/repos/igiteam/gtaiv-the-getaway-psx/git/trees/main?recursive=1](https://api.github.com/repos/igiteam/gtaiv-the-getaway-psx/git/trees/main?recursive=1)
 
 ## GTA IV Webassembly
-[https://wasmarcade.com/gta3](https://wasmarcade.com/gtaiv)
+[https://wasmarcade.com/gta4](https://wasmarcade.com/gta4)
 
 # Base Gameplay
 [![The Getaway Classic Collection - Reveal Trailer](https://i.ytimg.com/vi/2CA8c-4jyQQ/maxresdefault.jpg)](https://ytembed.macosxjs.com/?czAtTzFraldBeVk)
