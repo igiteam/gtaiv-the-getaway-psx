@@ -1,6 +1,5 @@
 [build]
-  # Update `publish` if your compiled web files live in a subfolder (e.g., "web/build" or "dist")
-  publish = "."
+  publish = "web/build"
 
 [[headers]]
   for = "/*"
